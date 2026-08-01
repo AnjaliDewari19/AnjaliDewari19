@@ -1,9 +1,9 @@
-#👋🏻 Hi , I'm Anjali Dewari <br>
+👋🏻 Hi , I'm Anjali Dewari <br>
 **Student at ABES Engineering College || B.Tech CSE Student || Open to internships** <br>
 
--🎓2nd Year Student CSE-DS <br>
--💻 **Currently learning:** Advanced Data Structures <br>
--💡 Passionate about Full-Stack Development, Data Analysis, and Problem Solving <br>
+ •🎓2nd Year Student CSE-DS <br>
+ •💻 **Currently learning:** Advanced Data Structures <br>
+ •💡 Passionate about Full-Stack Development, Data Analysis, and Problem Solving <br>
 Email Me 👉 ✉️ **anjalidewari19@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 ## 🌐 Socials:
