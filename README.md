@@ -1,10 +1,19 @@
-👋🏻 Hi , I'm Anjali Dewari <br>
-**Student at ABES Engineering College || B.Tech CSE Student || Open to internships** <br>
+<div align="center">
 
- •🎓2nd Year Student CSE-DS <br>
- •💻 **Currently learning:** Advanced Data Structures <br>
- •💡 Passionate about Full-Stack Development, Data Analysis, and Problem Solving <br>
-Email Me 👉 ✉️ **anjalidewari19@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+  #  Hi, I'm Anjali Dewari
+
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=pink&center=true&vCenter=true&width=500&lines=CSE+(Data+Science)+Student;DSA;Problem+Solver;Web+Development;Cloud)](https://git.io/typing-svg)
+
+
+---
+
+  🎓 **2nd Year B.Tech Student in CSE (Data Science)** at [ABES Engineering College](https://www.abes.ac.in/) <br>
+  💡 **Focus:** Passionate about Full-Stack Development, Data Analysis, and Problem Solving. <br>
+  💻 **Currently learning:** Advanced Data Structures. <br>
+  Email Me 👉 ✉️ **anjalidewari19@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+</div>
+
+---
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anjali-dewari-1b185b419) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anjalidewai19@gmail.com) 
