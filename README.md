@@ -1,8 +1,9 @@
 <div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:98FF98,100:FF69B4&height=170&section=header&text=%20Hii👋🏻,%20Anjali%20Dewari%20&fontSize=24&animation=fadeIn" />
+</p>
 
-  #  Hi, I'm Anjali Dewari
-
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=pink&center=true&vCenter=true&width=500&lines=CSE+(Data+Science)+Student;DSA;Problem+Solver;Web+Development;Cloud)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=98FF98&center=true&vCenter=true&width=500&lines=CSE+(Data+Science)+Student;DSA;Problem+Solver;Web+Development;Cloud)](https://git.io/typing-svg)
 </div>
 
 ---
