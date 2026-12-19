@@ -6,8 +6,6 @@
   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=98FF98&center=true&vCenter=true&width=500&lines=CSE+(Data+Science)+Student;DSA;Problem+Solver;Web+Development;Cloud)](https://git.io/typing-svg)
 </div>
 
----
-
 <div align="left">
   
   🎓 **2nd Year B.Tech Student in CSE (Data Science)** at [ABES Engineering College](https://www.abes.ac.in/) <br>
