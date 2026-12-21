@@ -38,7 +38,7 @@
 
 ### 📌 Featured Projects
 
-### 📚 [Coachmate](https://github.com/AnjaliDewari19/Coachmate.git)
+### 📚 [Coachmate](https://github.com/AnjaliDewari19/Coachmste.git)
 > A smart coaching management system to manage students, fees, attendance, marks, and academic performance.<br>
 > **Tech:** React.js, JavaScript, CSS, Node.js, Express.js, MongoDB, Mongoose, REST APIs, Git & GitHub.
 
