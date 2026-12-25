@@ -38,7 +38,7 @@
 
 ### 📌 Featured Projects
 
-### 📚 [Coachmate](https://github.com/AnjaliDewari19/Coachmste.git)
+### 📚 [COACHMATE](https://github.com/AnjaliDewari19/Coachmste.git)
 > A smart coaching management system to manage students, fees, attendance, marks, and academic performance.<br>
 > **Tech:** React.js, JavaScript, CSS, Node.js, Express.js, MongoDB, Mongoose, REST APIs, Git & GitHub.
 
@@ -46,9 +46,9 @@
 > Modern and responsive fashion website built with React.js. It showcases different categories of ethnic wear such as Short Kurtis, Long Kurtis, Layered Gowns, and Farsi Suits.  
 > **Tech:** React.js, HTML5, CSS3, JavaScript,  Git & GitHub.
 
-### ⚡ [abtalks-redesign](https://github.com/AnjaliDewari19/abtalks-redesign.git)
-> A mobile-first, gamified platform redesign of the ABTalks 60-Day Coding Sprint aimed at boosting student retention with leaderboards and interactive contribution maps.  
-> **Tech:** JavaScript, HTML, CSS
+### ⚡ [CLOUDWISE](https://github.com/AnjaliDewari19/Cloudwise.git)
+> CloudWise is a cloud advisory platform that estimates costs, recommends service models, and simulates elastic scaling for modern workloads.<br>
+> **Tech:** React, Vite, Chart.js, Node.js, Express, and PostgreSQL
 
 ---
 
